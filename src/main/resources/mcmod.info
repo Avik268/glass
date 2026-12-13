@@ -1,0 +1,15 @@
+[
+{
+  "modid": "glassclient",
+  "name": "Glass Client",
+  "description": "Premium client with a glass menu, HUD, performance and render tools.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "authorList": ["WildFox"],
+  "credits": "Ported from the Fabric version of Glass Client",
+  "logoFile": "assets/glassclient/icon.png",
+  "screenshots": [],
+  "dependencies": []
+}
+]

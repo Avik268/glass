@@ -1,0 +1,15 @@
+{
+    "targets": [ "aa", "swap", "previous" ],
+    "passes": [
+        { "name": "fxaa", "intarget": "minecraft:main", "outtarget": "aa" },
+        {
+            "name": "glassblur",
+            "intarget": "aa",
+            "outtarget": "swap",
+            "auxtargets": [ { "name": "PrevSampler", "id": "previous" } ],
+            "uniforms": [ { "name": "Blend", "values": [ 0.66 ] } ]
+        },
+        { "name": "blit", "intarget": "swap", "outtarget": "previous" },
+        { "name": "blit", "intarget": "swap", "outtarget": "minecraft:main" }
+    ]
+}
