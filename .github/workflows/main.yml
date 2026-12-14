@@ -13,8 +13,9 @@ jobs:
           java-version: 17
       - name: Unzip and build
         run: |
-          unzip -q -o ./*.zip
-          cd "$(dirname "$(find . -name gradlew -not -path './.git/*' | head -1)")"
+          for z in ./*.zip; do unzip -q -o "$z"; done
+          cd "$(dirname "$(find . -name build.gradle.kts -not -path './.git/*' | head -1)")"
+          pwd
           chmod +x gradlew
           ./gradlew build
           mkdir -p "$GITHUB_WORKSPACE/out"
